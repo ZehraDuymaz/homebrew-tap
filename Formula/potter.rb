@@ -1,8 +1,8 @@
 class Potter < Formula
   desc "Lightweight terminal Pomodoro timer with tasks, focus history and music"
   homepage "https://github.com/ZehraDuymaz/potter"
-  url "https://github.com/ZehraDuymaz/potter/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "c8623077675cf168eeb7fa76dea37fd248c72d786625819e9015ae6a49d27874"
+  url "https://github.com/ZehraDuymaz/potter/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "1e929ff61cd5f9c3ab7118f1b89408954fa36fc349325955664d972af520e261"
   license "GPL-3.0-or-later"
   head "https://github.com/ZehraDuymaz/potter.git", branch: "main"
 
